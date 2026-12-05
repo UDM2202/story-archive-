@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+backend/data/
+.env
+
+# Private: client brief and unrelated notes, keep out of the public repo
+*Developer Brief*.pdf
+noxbingo.txt
